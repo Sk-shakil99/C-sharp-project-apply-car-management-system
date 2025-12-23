@@ -1,0 +1,13 @@
+F:\hello world\Car management system\car management system\bin\Debug\car management system.exe.config
+F:\hello world\Car management system\car management system\bin\Debug\car management system.exe
+F:\hello world\Car management system\car management system\bin\Debug\car management system.pdb
+F:\hello world\Car management system\car management system\obj\Debug\car management system.csproj.AssemblyReference.cache
+F:\hello world\Car management system\car management system\obj\Debug\car_management_system.Cars.resources
+F:\hello world\Car management system\car management system\obj\Debug\car_management_system.Change_Password.resources
+F:\hello world\Car management system\car management system\obj\Debug\car_management_system.Form1.resources
+F:\hello world\Car management system\car management system\obj\Debug\car_management_system.Properties.Resources.resources
+F:\hello world\Car management system\car management system\obj\Debug\car_management_system.User_Profile.resources
+F:\hello world\Car management system\car management system\obj\Debug\car management system.csproj.GenerateResource.cache
+F:\hello world\Car management system\car management system\obj\Debug\car management system.csproj.CoreCompileInputs.cache
+F:\hello world\Car management system\car management system\obj\Debug\car management system.exe
+F:\hello world\Car management system\car management system\obj\Debug\car management system.pdb
